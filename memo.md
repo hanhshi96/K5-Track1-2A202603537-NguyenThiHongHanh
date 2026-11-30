@@ -1,7 +1,7 @@
 # Teardown · CANVA
 
 Họ tên: Nguyễn Thị Hồng Hạnh · Mã học viên: 2A202603537 
-**Vì sao chọn sản phẩm này:** 
+**Vì sao chọn sản phẩm này:** Học viên từng dùng Canva trong thời gian trước đây, có thể hiểu sản phẩm này, muốn chọn để deep dive sản phẩm này.
 
 ## §1. Timeline
 
